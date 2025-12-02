@@ -1,0 +1,252 @@
+/*==============ESTILOS PACIENTES HOY=================*/
+.top-datos{
+    position: fixed;
+    top: 18%;
+    left: 20%;
+    /*transform: translate(-50%, -50%);*/
+    width: 78%;
+    height: 10%;
+    color: #1f6e69;
+
+    /*background: lightblue;*/
+}
+.top-datos h2{
+    font-size: 20px;
+}
+
+.paciente-dia{
+    position: fixed;
+    top: 32%;
+    left: 19%;
+    background: #FFFFFF;
+    width: 78%;
+    height: 65%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    color: #1f6e69;
+}
+.separacion{
+    background-color: #DCEDEC;
+    width: 100%;
+    height: 2px;
+}
+.caja1{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.top-paciente{
+    width: 96%;
+    display: flex;
+    align-items: center;
+    margin: 25px;
+}
+.top-paciente p{margin-left: 10px;}
+
+.caja-tabla{
+    width: 100%;
+    height: 80%;
+    align-items: center;
+    overflow-y: auto;
+    justify-content: center;
+}
+.table-pacientes{
+    width: 96%;
+    margin: 24px;
+}
+.table-pacientes tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+.table-pacientes tbody tr:nth-child(even) {
+  background-color: #EEF2EE80;
+}
+
+.fila-def{
+    color: #FFFFFF;
+    background-color: #1c5c6f;
+    height: 50px;
+}
+.fila-def td{
+    padding-left: 10px;
+    
+}
+.fila{
+    color: #333333;
+    font-size: 14px;
+    justify-content: left;
+    /*font-family: 'Animo';*/
+    height: 65px;
+}
+.fila-pendiente td{
+    padding-left: 10px;
+}
+.fila-atendido td{
+    padding-left: 10px;
+}
+.fila .fila-pendiente td{
+    padding-left: 20px;
+    height: 30px;
+}
+.btn{
+    padding: 6px 12px; 
+    border: none; 
+    cursor: pointer;
+    background-color: #1c5c6f;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+}
+.btn p {
+    padding-left: 10px;
+}
+.Pendiente{
+    padding: 6px 12px; 
+    border: none; 
+    cursor: pointer;
+    background-color: #FE9A00;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+.Atendido{
+    padding: 6px 12px; 
+    border: none; 
+    cursor: pointer;
+    background-color: #56BBAB;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/*==============ESTILOS AGENDA=================*/
+
+
+.top-agenda{
+    position: fixed;
+    top: 18%;
+    left: 18%;
+    /*transform: translate(-50%, -50%);*/
+    width: 80%;
+    height: 112px;
+    color: #1f6e69;
+    background: linear-gradient(to bottom,#267373, #3BAA9D);
+    border-radius: 20px;
+    /*background: lightblue;*/
+}
+.datos-personales{
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.datos{
+    display: flex;
+    color: #FFFFFF;
+    width: 30%;
+    margin-left: 20px;
+    align-items: center;
+}
+.tipo-estatico{
+    font-size: 12px;
+}
+.tipo-recuperado{
+    font-size: 16px;
+}
+.dato{
+    margin-left: 10px;
+}
+.datos-calendario{
+    position: fixed;
+    top: 36%;
+    left: 18%;
+    width: 80%;
+    height: 60%;
+    display: flex;
+    /*padding-top: 20px;
+    padding-bottom: 20px;*/
+}
+.calendario{
+    width: 27%;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+.calendario-citas{
+    width: 70%;
+    margin-left: 3%;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+.top-calendario{
+    display: flex;
+    align-items: center;
+}
+.top-calendario p{margin-left: 10px; color: #005C5D;}
+.caja-top-calendario{
+    margin: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.agenda-principal{
+    width: 100%;
+    height: 100%;
+}
+.porta-agenda{
+    width: 100%;
+    height: 82%;
+    padding: 20px;
+}
+.agenda-nav{
+    display: flex;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.agenda-titulo{
+    margin-left: 15px; 
+    margin-right: 15px; 
+    font-size: 14px;
+}
+.calendario-grid{
+    width: 90%;
+    height: 90%;
+    margin-left: 16px;
+}
+.dias-titulos{
+    font-size: 12.8px;
+    color: #717182;
+    align-items: center;
+    margin-left: 20px;
+    /*justify-content: center;*/
+}
+.dia{
+    border-radius: 5px;
+    padding: 3px    ;
+}
+.estilo-hoy .dia{
+    background-color: #030213;
+    color: #FFFFFF;
+}
+.estilo-seleccionado .dia{
+    outline: 2px solid #56bbab;
+    outline-offset: 2px;
+}
+.mes-adjuntos{
+    color: #717182;
+    
+}
+.caja-datos-dia{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+.titulo-citas{
+    display: flex;
+    align-items: center;
+}
+

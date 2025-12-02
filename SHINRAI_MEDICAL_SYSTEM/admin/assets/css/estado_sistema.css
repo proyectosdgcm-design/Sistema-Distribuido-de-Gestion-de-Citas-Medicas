@@ -1,0 +1,274 @@
+/* -------------------------
+   ESTILO GENERAL DEL DASHBOARD
+   ------------------------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #F5F7F9;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #2c3e50;
+}
+
+.dashboard-container {
+    padding: 30px 50px;
+    margin-top: 100px;
+    margin-left: 260px; /* espacio para la barra lateral */
+}
+
+.dashboard-container p {
+    font-size: 15px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    color: #007b82;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dashboard-container h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #007b82;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* TÍTULOS */
+.titulo {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #1B3C59;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #1B3C59;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* -------------------------
+   TARJETAS / CARDS
+   ------------------------- */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.06);
+}
+
+/* -------------------------
+   SECCIÓN: ESTADO DE SEDES
+   ------------------------- */
+
+.sedes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* Tarjeta base */
+.sede-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px;
+    border-left: 5px solid #ccc; /* por defecto */
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+}
+
+.ok, .sync, .off {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px; /* bordes redondeados */
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+/* Colores según estado */
+.ok {
+    background-color: #4CAF50; /* verde */
+}
+
+.sync {
+    background-color: #2196F3; /* azul */
+}
+
+.off {
+    background-color: #F44336; /* rojo */
+}
+
+
+
+.sede-titulo {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* BADGES */
+.badge {
+    padding: 3px 10px;
+    font-size: 12px;
+    border-radius: 30px;
+    color: white;
+}
+
+.badge-online { background: #2ECC71; }       /* verde */
+.badge-syncing { background: #3498DB; }      /* azul */
+.badge-offline { background: #E74C3C; }      /* rojo */
+
+/* texto de estado */
+.sede-ultima-sync {
+    font-size: 13px;
+    color: #6b7b8c;
+}
+
+
+
+/* Contenedor de backups */
+.backup-container {
+    display: flex;
+    flex-direction: column; /* una columna de backups */
+    gap: 12px; /* separación entre backups */
+    padding: 0; /* eliminamos padding interno, cada item tiene el suyo */
+}
+
+/* Cada backup */
+.backup-item {
+    display: flex;
+    flex-direction: column;
+    background: #FAFAFA;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #e7e7e7;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    gap: 6px;
+}
+
+/* Fila principal: icono + tipo y estado */
+.backup-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Badge de estado */
+.ok, .sync, .off {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.ok { background-color: #4CAF50; }
+.sync { background-color: #2196F3; }
+.off { background-color: #F44336; }
+
+/* Información secundaria */
+.backup-item small {
+    display: block;
+    font-size: 12px;
+    color: #555;
+}
+
+
+
+/* -------------------------
+   SECCIÓN: LOGS
+   ------------------------- */
+
+/* Contenedor de logs */
+.logs {
+    overflow-x: auto; /* permite scroll horizontal en pantallas pequeñas */
+    margin-top: 12px;
+}
+
+/* Tabla */
+.logs table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabecera */
+.logs th {
+    text-align: left;
+    padding: 12px 10px;
+    background: #007b82;
+    color: white;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+
+/* Celdas */
+.logs td {
+    padding: 10px;
+    border-bottom: 1px solid #E6E6E6;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* Fila alterna */
+.logs tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Tipo de log */
+.log-type {
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 12px;
+    color: white;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+/* Colores según tipo */
+.tipo-exito { background-color: #2ECC71; }
+.tipo-error { background-color: #E74C3C; }
+.tipo-info  { background-color: #3498DB; }
+.tipo-warning { background-color: #F39C12; } /* opcional */
+
+/* -------------------------
+   LOADING
+   ------------------------- */
+
+.loading {
+    color: #6b7b8c;
+    padding: 10px;
+    font-style: italic;
+}
+
+/* -------------------------
+   RESPONSIVE
+   ------------------------- */
+
+@media (max-width: 1200px) {
+    .sedes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .sedes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .backup-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
